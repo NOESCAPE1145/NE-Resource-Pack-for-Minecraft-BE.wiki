@@ -1,1 +1,1 @@
-Welcome to the NE-Resource-Pack-for-Minecraft-BE wiki!
+这个人很神秘，钻石都没留下。。
